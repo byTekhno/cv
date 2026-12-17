@@ -9,19 +9,26 @@ Andrwhat86@gmail.com · [Telegram @byTekhno](https://t.me/byTekhno) · [GitHub](
 
 ## Кратко
 
-Начинающий Manual QA с учебной практикой и полной тестовой документацией в GitHub.  
-Пишу тест-кейсы, чек-листы и баг-репорты; применяю базовый тест-дизайн.  
-Ищу позицию **Junior Manual QA** в продуктовой команде.
+Начинающий Manual QA с учебной практикой, практикой на билде Spinova (Steam, собственный движок) и полной тестовой документацией в GitHub.
 
 |                     |                                                               |
 | ------------------- | ------------------------------------------------------------- |
 | **Сильные стороны** | внимательность, системность в документации и прогонах         |
-| **Фокус**           | web / mobile (ручное), продуктовое QA                         |
+| **Фокус**           | web / mobile (ручное), продуктовое QA, игровое QA             |
 | **Сейчас учу**      | API (Postman/Swagger), основы клиент-сервер и БД, базовый код |
 
 ---
 
 ## Портфолио
+### [spinova-qa](https://github.com/byTekhno/spinova-qa)
+
+Ручное тестирование игры **Spinova** (Steam, рогалик-декбилдер на собственном движке) — практика на реальном билде 0.0.19, 19.11.2026
+
+- Тест-план: **81 проверка** (P0/P1/P2) — [checklists/spinova-checklist.md](https://github.com/byTekhno/spinova-qa/blob/main/checklists/spinova-checklist.md)
+- Test run: **81/81 Pass** — [test-runs/spinova-0.0.19.md](https://github.com/byTekhno/spinova-qa/blob/main/test-runs/spinova-0.0.19.md)
+- Конфигурация: Win 11 / RTX 3060 / DX11 / 1920×1080 / Fullscreen
+- Покрыто: основной цикл, сохранения/Steam Cloud, комбо-формулы, режимы поля, Древние, инструменты, благословения/клятвы, день/ночь, магазин, локализация RU/EN, Steam-интеграции, soak 24–72 ч, fuzzing сейвов/конфигов
+- Структура: [`checklists/`](https://github.com/byTekhno/spinova-qa/tree/main/checklists) · [`test-runs/`](https://github.com/byTekhno/spinova-qa/tree/main/test-runs) · [`screenshots/`](https://github.com/byTekhno/spinova-qa/tree/main/screenshots)
 
 ### [saucedemo-qa](https://github.com/byTekhno/saucedemo-qa)
 
@@ -64,6 +71,7 @@ Andrwhat86@gmail.com · [Telegram @byTekhno](https://t.me/byTekhno) · [GitHub](
 **Тест-дизайн:** EP · BVA · Decision Table · Pairwise · State Transition  
 **Документация:** тест-кейсы · чек-листы · баг-репорты · test runs  
 **Инструменты:** DevTools · Jira (учебный проект) · Qase (учебный проект) · TestIT · Git / GitHub  
+**Игровое QA:** тест-план P0/P1/P2 · сохранения/Steam Cloud · комбо-формулы · soak 24–72 ч · fuzzing сейвов/конфигов · Steam-интеграции (достижения, оверлей, Steam Input, Big Picture) · локализация RU/EN
 **Языки:** RU — родной · EN — A2
 
 ---
